@@ -241,8 +241,8 @@
     <ListingFee>PackageBBL</ListingFee>
     <ManagerName>Всё прозрачно</ManagerName>
     <Category>Ремонт и строительство</Category>
-    <Address>Тюменская область, Тюменский район, деревня Ожогина</Address>
-    <Title>Стеклянные перила с чёрным контуром — Ожогина</Title>
+    <Address>Тюменская обл., г.о. Тюмень, д. Ожогина, Садовая ул., 10</Address>
+    <Title>Стеклянные перила для лестницы на заказ</Title>
     <Description>Принимаем заказы на стеклянные ограждения: Ожогина, Тюмень и пригород. Указанный населённый пункт — территория выезда. Возможность, дату и стоимость выезда согласуем по адресу объекта.
 
 Стеклянное ограждение лестницы с чёрными элементами оформления. Для интерьера с тёмным металлом, светлыми стенами и деревянной либо каменной отделкой.
@@ -284,6 +284,7 @@
   </Ad>
   <Ad>
     <Id>biggame-tyumen-nov15-perevalovo-glass-railing</Id>
+    <DateEnd>2026-12-09</DateEnd>
     <AvitoId>8380005018</AvitoId>
     <ListingFee>PackageBBL</ListingFee>
     <ManagerName>Всё прозрачно</ManagerName>
@@ -378,6 +379,7 @@
   </Ad>
   <Ad>
     <Id>biggame-tyumen-nov15-zubareva-glass-railing</Id>
+    <DateEnd>2026-12-09</DateEnd>
     <AvitoId>8472813162</AvitoId>
     <ListingFee>PackageBBL</ListingFee>
     <ManagerName>Всё прозрачно</ManagerName>
@@ -519,6 +521,7 @@
   </Ad>
   <Ad>
     <Id>biggame-tyumen-nov15-lugovoe-glass-railing</Id>
+    <DateEnd>2026-12-09</DateEnd>
     <AvitoId>8472144001</AvitoId>
     <ListingFee>PackageBBL</ListingFee>
     <ManagerName>Всё прозрачно</ManagerName>
@@ -848,6 +851,7 @@
   </Ad>
   <Ad>
     <Id>biggame-tyumen-nov15-embaevo-glass-railing</Id>
+    <DateEnd>2026-12-09</DateEnd>
     <AvitoId>8445899021</AvitoId>
     <ListingFee>PackageBBL</ListingFee>
     <ManagerName>Всё прозрачно</ManagerName>
@@ -942,6 +946,7 @@
   </Ad>
   <Ad>
     <Id>biggame-tyumen-nov15-turaeva-glass-railing</Id>
+    <DateEnd>2026-12-09</DateEnd>
     <AvitoId>8471939029</AvitoId>
     <ListingFee>PackageBBL</ListingFee>
     <ManagerName>Всё прозрачно</ManagerName>
@@ -1397,8 +1402,8 @@
     <ListingFee>Package</ListingFee>
     <ManagerName>Всё прозрачно</ManagerName>
     <Category>Ремонт и строительство</Category>
-    <Address>Тюмень</Address>
-    <Title>Стеклянное ограждение террасы — матовая бронза</Title>
+    <Address>Тюменская обл., Тюмень, Центральная пл.</Address>
+    <Title>Стеклянное ограждение террасы под заказ</Title>
     <Description>Стеклянное ограждение террасы с матовым бронзовым заполнением — под размеры вашего объекта в Тюмени.
 
 Этот вариант — ограждение между полноразмерными металлическими стойками, с верхним поручнем. Матовое стекло в бронзовом оттенке пропускает рассеянный свет и делает пространство за ним менее просматриваемым, чем прозрачное стекло. Степень просматриваемости зависит от освещения и расстояния до стекла. Оттенок и фактуру согласовываем по образцу.
@@ -1428,8 +1433,8 @@
     <ListingFee>Package</ListingFee>
     <ManagerName>Всё прозрачно</ManagerName>
     <Category>Ремонт и строительство</Category>
-    <Address>Тюмень</Address>
-    <Title>Стеклянное ограждение лестницы до потолка</Title>
+    <Address>Тюменская обл., Тюмень, Центральная пл.</Address>
+    <Title>Стеклянное ограждение лестницы от пола до потолка</Title>
     <Description>Прозрачное высокое ограждение лестничного проёма от пола до потолка. Панели закрепляются по проекту в верхней и нижней части проёма; это ограждение полной высоты, а не обычные перила до пояса. Изготавливаем по размерам объекта и монтируем в Тюмени.
 
 Высоту и ширину проёма, размер отдельных панелей, состав стекла и места крепления определяем после проверки основания. Нагрузку на потолок или отделку без проверки не предполагаем. Конкретный материал, оттенок и доступность подтверждаем до заказа.
@@ -1777,7 +1782,8 @@
     <PurposeFor><Option>Лестницы</Option></PurposeFor><Material>Стекло</Material>
   <ProductSubType>Перила</ProductSubType><AdStatus>Free</AdStatus></Ad>
   <Ad><ManagerName>Всё прозрачно</ManagerName>
-    <Id>biggame-tyumen-floor-track-partition</Id><Title>Раздвижная перегородка с нижней направляющей</Title><Description>147 000 ₽ под ключ — столько стоила в нашем расчёте для Тюмени перегородка между комнатами на проём 3,38 × 2,70 м. Это пример октября 2025 года. На другой проём подготовим расчёт по его размерам.
+    <Id>biggame-tyumen-floor-track-partition</Id>
+    <DateEnd>2026-12-09</DateEnd><Title>Раздвижная перегородка с нижней направляющей</Title><Description>147 000 ₽ под ключ — столько стоила в нашем расчёте для Тюмени перегородка между комнатами на проём 3,38 × 2,70 м. Это пример октября 2025 года. На другой проём подготовим расчёт по его размерам.
 
 В этом варианте две стеклянные створки сдвигаются вдоль одной неподвижной секции. Внизу проходит направляющая, под которую предусматривают закладную. Стекло прозрачное М1, профиль чёрный. На проектных визуализациях видно, как направляющая проходит через проём и где оказываются створки после открывания.
 
@@ -1794,7 +1800,8 @@
 Пример расчёта за май 2026 года: две стороны балкона длиной 3 и 1,5 м, высота около 1,20 м. За весь комплект насчитали 92 720 ₽. В сумму вошли замер, проектирование, изготовление, доставка и установка. Цена в карточке относится к этим размерам. Для другого балкона сделаем отдельный расчёт.
 
 Для начала напишите длину каждой стороны и высоту перил. Например, «3 м + 1,5 м, высота 1,2 м». Этого достаточно, чтобы обсудить ваш балкон в чате. Фото можно добавить позже. В галерее показаны проектные визуализации вариантов исполнения.</Description><Address>Тюмень</Address><Price>92720</Price><Category>Ремонт и строительство</Category><GoodsType>Ворота, заборы и ограждения</GoodsType><FenceType>Ограждения и сетки</FenceType><GuardrailSubType>Ограждение для балкона и террас</GuardrailSubType><CountryExpedition>Россия</CountryExpedition><AdType>Товар от производителя</AdType><Condition>Новое</Condition><Availability>Под заказ</Availability><Delivery>Выключена</Delivery><ContactMethod>В сообщениях</ContactMethod><InternetCalls>Нет</InternetCalls><AdStatus>Free</AdStatus><ListingFee>Package</ListingFee><Images><Image url="https://raw.githubusercontent.com/edsilniy-dot/biggame-avito-feed-static/25e1be8ebaa53bc75e6a5db790ec21d0728a8c35/avito/tyumen_inner_balcony_glass/assets/e41020354687d9a531c5943cd7862072e021f240f5ccb8cab054e4500e14daa4.jpg" /><Image url="https://raw.githubusercontent.com/edsilniy-dot/biggame-avito-feed-static/25e1be8ebaa53bc75e6a5db790ec21d0728a8c35/avito/tyumen_inner_balcony_glass/assets/594e549a3992178045b8782f9f948b68c3061f101fa0eb4efd172bc62fb3dfe0.jpg" /><Image url="https://raw.githubusercontent.com/edsilniy-dot/biggame-avito-feed-static/25e1be8ebaa53bc75e6a5db790ec21d0728a8c35/avito/tyumen_inner_balcony_glass/assets/da5c4cbf7fd2ddc9b6d578c318295c93563a84bd3fe54e3b325d54fda918343c.jpg" /><Image url="https://raw.githubusercontent.com/edsilniy-dot/biggame-avito-feed-static/25e1be8ebaa53bc75e6a5db790ec21d0728a8c35/avito/tyumen_inner_balcony_glass/assets/3e6c428fd0f5665599bb5c383908cb60e10e6c55af177b2581e5b14ea40c5670.jpg" /><Image url="https://raw.githubusercontent.com/edsilniy-dot/biggame-avito-feed-static/25e1be8ebaa53bc75e6a5db790ec21d0728a8c35/avito/tyumen_inner_balcony_glass/assets/c2139aa2fb25e3ae9cd5cdf138bf2ea3d366631b192edb08c5bfa41499390896.jpg" /><Image url="https://raw.githubusercontent.com/edsilniy-dot/biggame-avito-feed-static/25e1be8ebaa53bc75e6a5db790ec21d0728a8c35/avito/tyumen_inner_balcony_glass/assets/01bd6f01a91e0e75bbc79b42a018240354a9102330e907ff56e00149c99ccf7a.jpg" /><Image url="https://raw.githubusercontent.com/edsilniy-dot/biggame-avito-feed-static/25e1be8ebaa53bc75e6a5db790ec21d0728a8c35/avito/tyumen_inner_balcony_glass/assets/16cd88b6350b6f99aa61ede603d3dd9f650a32b85d19e584467517bcd1de77d4.jpg" /><Image url="https://raw.githubusercontent.com/edsilniy-dot/biggame-avito-feed-static/25e1be8ebaa53bc75e6a5db790ec21d0728a8c35/avito/tyumen_inner_balcony_glass/assets/d9c56ef5f0a608292184e68adf203acd1722b45b28359086170b1e45fd2f13bc.jpg" /><Image url="https://raw.githubusercontent.com/edsilniy-dot/biggame-avito-feed-static/25e1be8ebaa53bc75e6a5db790ec21d0728a8c35/avito/tyumen_inner_balcony_glass/assets/2554789448dbd0767fab60cca9b023229644f65599b6b77a7a5555abf6371e7d.jpg" /><Image url="https://raw.githubusercontent.com/edsilniy-dot/biggame-avito-feed-static/25e1be8ebaa53bc75e6a5db790ec21d0728a8c35/avito/tyumen_inner_balcony_glass/assets/ae66c2acdb1bdddc04875088252c39d155254ff17870800499c8820f859b7757.jpg" /></Images></Ad><Ad><ManagerName>Всё прозрачно</ManagerName>
-    <Id>biggame-tyumen-linked-slider</Id><Title>Стеклянная перегородка с синхронным открыванием</Title><Description>Когда обе створки должны уходить в одну сторону, подойдёт перегородка с синхронным открыванием. В этом варианте правая секция неподвижна. Левая и средняя связаны между собой и сдвигаются вправо по верхней направляющей. Проход освобождается слева.
+    <Id>biggame-tyumen-linked-slider</Id>
+    <DateEnd>2026-12-09</DateEnd><Title>Стеклянная перегородка с синхронным открыванием</Title><Description>Когда обе створки должны уходить в одну сторону, подойдёт перегородка с синхронным открыванием. В этом варианте правая секция неподвижна. Левая и средняя связаны между собой и сдвигаются вправо по верхней направляющей. Проход освобождается слева.
 
 Для проёма 1,94 × 2,60 м в Тюмени в ноябре 2025 года мы считали вариант из матового графитового стекла 4 мм с белой фурнитурой. Конструкция — 140 000–150 000 ₽, доставка и монтаж вместе — 22 000 ₽. Итого за тот проём — 162 000–172 000 ₽. В карточке указана нижняя граница этого расчёта с работами. Стоимость и ширину свободного прохода для другого помещения посчитаем отдельно.
 
